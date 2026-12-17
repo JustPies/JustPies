@@ -84,8 +84,8 @@ Most grammar rules can be taught via Google or YouTube, so I don't make a huge d
 I wrote a novel as the final project of earning my MFA. It's a post-apocalyptic with aliens. It's still a work in progress.
 Here are two pieces with some history:
 
-- [The Static-y Flip of Dave Carmine](samples/The%20Static-y%20Flip%20of%20Dave%20Carmine.docx)
-- [Comedians Not Comedians](samples/Comedians%20Not%20Comedians.docx)
+- [The Static-y Flip of Dave Carmine](samples/Carmine.md)
+- [Comedians Not Comedians](samples/Comedians.md)
 
 - **Jacob's Mirror** on [Coastlines](https://www.fau.edu/artsandletters/coastlines/fiction/).
 
