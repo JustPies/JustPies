@@ -1,4 +1,4 @@
-# Justin Piesco: Writing Portfolio [In progress]
+# Justin Piesco: Writing Portfolio
 
 _To view my work from Microsoft, you can see my [technical writing portfolio](https://github.com/JustPies/JustPies/blob/main/Technical%20Portfolio/Technical%20Portfolio.md)._
 
@@ -12,7 +12,7 @@ I can point to my experience teaching, my consulting of literally thousands of a
 
 A ton of my writing has been in service to others: hundreds of personalized full-paged, single-spaced feedback documents to students' business proposals, marginal notes for rough drafts of novels, dissertations, masters theses, primary and secondary med school applications, and a lot more.
 
-I have my comments saved alongside dialog lesson plans, translation best-practice guides, grammar documents--usually with copious amounts of pop-culture references to make them palletable--but how well do those translate to showing I can write good copy? Good social content?
+I have my comments saved alongside dialog lesson plans, translation best-practice guides, grammar documents--usually with copious amounts of pop-culture references to make them palatable--but how well do those translate to showing I can write good copy? Good social content?
 
 I have public-facing pieces, sure, but not nearly as many as I'd like.
 
@@ -64,7 +64,7 @@ These are the types of students I consulted:
 - MBAs
 - Law students
 
-I've worked on business captones, marketing memos, psychology research, music theory, and more critical thinking essays than I can remember.
+I've worked on business capstones, marketing memos, psychology research, music theory, and more critical thinking essays than I can remember.
 
 ### Tutor
 
@@ -75,12 +75,12 @@ Did someone throw around the phrase "copula deletion" and you want to know what 
 
 Most grammar rules can be taught via Google or YouTube, so I don't make a huge deal out of this work.
 
-"I can explain the plu perfect tense," isn't something I say much at parties. Usually.
+"I can explain the plu-perfect tense," isn't something I say much at parties. Usually.
 
 ### Instructor
 
 I taught the following University courses: College Writing 1, College Writing 2, & Creative Writing.
-I also taught the following supplimental courses through FAU's community programs: Community Fiction Workshop, SciFi Collaboration lab.
+I also taught the following supplemental courses through FAU's community programs: Community Fiction Workshop, SciFi Collaboration lab.
 
 ### Fiction
 
