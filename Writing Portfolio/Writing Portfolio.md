@@ -33,12 +33,13 @@ The following sections give you an in-the-weeds look of what I've done and the k
 ## Writing Roles
 
 - [Content Writing](#content-writing)
-- [Consultant](#consultant)
-- [Tutor](#tutor)
-- [Instructor](#instructor)
 - [Fiction](#Fiction)
 - [Editor](#editor)
 - [Podcasts](#podcasts)
+- [Consultant](#consultant)
+- [Tutor](#tutor)
+- [Instructor](#instructor)
+
 
 ### Content Writing
 
@@ -51,6 +52,32 @@ As an editor in 2019-2020 (see [editor](#editor)) for FAU's [literary journal's]
 Since then, my voice has improved, so now I'm posting on LinkedIn, building my personal brand. Here's a sample:
 
 - [Networking Improves the LinkedIn experience](https://www.linkedin.com/feed/update/urn:li:activity:7505253290029383680/)
+
+### Fiction
+
+I wrote a novel as the final project of earning my MFA. It's a post-apocalyptic with aliens. It's still a work in progress.
+Here are two pieces with some history:
+
+- [Comedians Not Comedians](Samples/Comedians.md)
+- [The Static-y Flip of Dave Carmine](Samples/Carmine.md)
+
+- **Jacob's Mirror** on [Coastlines](https://www.fau.edu/artsandletters/coastlines/fiction/).
+
+### Editor
+
+I'm currently the freelance Editor for the up-and-coming publisher, [Countdown Publishing](https://www.countdownpublishing.com).
+
+(2018-2020) Fiction and Translation Editor at [Swamp Ape Review](https://www.swampapereview.com/)
+
+### Podcasts
+
+I co-hosted the ["Wine Piece" podcast](https://www.youtube.com/@WinePiece).
+
+My co-host Mitch had a part-time wine job and wanted to do a podcast. I wanted him to watch "One Piece."
+
+The podcast was our compromise.
+
+I've also been an expert guest on the [Nerding with Friends podcast](https://www.youtube.com/@nerdingwithfriends7888).
 
 ### Consultant
 
@@ -81,31 +108,5 @@ Most grammar rules can be taught via Google or YouTube, so I don't make a huge d
 
 I taught the following University courses: College Writing 1, College Writing 2, & Creative Writing.
 I also taught the following supplemental courses through FAU's community programs: Community Fiction Workshop, SciFi Collaboration lab.
-
-### Fiction
-
-I wrote a novel as the final project of earning my MFA. It's a post-apocalyptic with aliens. It's still a work in progress.
-Here are two pieces with some history:
-
-- [The Static-y Flip of Dave Carmine](Samples/Carmine.md)
-- [Comedians Not Comedians](Samples/Comedians.md)
-
-- **Jacob's Mirror** on [Coastlines](https://www.fau.edu/artsandletters/coastlines/fiction/).
-
-### Editor
-
-I'm currently the freelance Editor for the up-and-coming publisher, [Countdown Publishing](https://www.countdownpublishing.com).
-
-(2018-2020) Fiction and Translation Editor at [Swamp Ape Review](https://www.swampapereview.com/)
-
-### Podcasts
-
-I co-hosted the ["Wine Piece" podcast](https://www.youtube.com/@WinePiece).
-
-My co-host Mitch had a part-time wine job and wanted to do a podcast. I wanted him to watch "One Piece."
-
-The podcast was our compromise.
-
-I've also been an expert guest on the [Nerding with Friends podcast](https://www.youtube.com/@nerdingwithfriends7888).
 
 ##
